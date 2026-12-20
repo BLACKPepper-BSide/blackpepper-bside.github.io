@@ -1,0 +1,68 @@
+:root{font-family:system-ui,-apple-system,"Yu Gothic",sans-serif;color:#231e32;background:#f9f7f3;line-height:1.75;--ink:#241936;--accent:#543482;--muted:#585162;--line:#dcd4e4;--paper:#fffdf9;--tint:#f2e8f8;--blue:#243e84}
+*{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.23em}
+a:hover{color:#362052}
+a:focus-visible,summary:focus-visible{outline:3px solid #7651a5;outline-offset:3px}
+:where(h1,h2,h3,p,figure,dl){margin:0}
+:where(h1,h2,h3){line-height:1.31}
+p+p{margin-top:.8rem}
+.container{width:min(100% - 2rem,68rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:2;background:white;padding:.5rem}
+.skip:focus{top:.5rem}
+header,footer{background:var(--paper);border-block:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;justify-content:space-between;align-items:center;padding:.35rem 0}
+.brand{font-size:1.3rem;font-weight:850;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand-mark{display:inline-block;border-radius:.42rem;background:var(--accent);color:white;padding:.05rem .43rem;margin-right:.35rem;font-weight:850}
+nav{display:flex;gap:0 1rem;flex-wrap:wrap}
+nav a{min-height:44px;display:inline-flex;align-items:center;font-size:.94rem}
+.hero{background:var(--tint);border-bottom:1px solid var(--line);padding:clamp(2rem,7vw,5.5rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+h1{font-size:clamp(2rem,5vw,4.1rem);letter-spacing:-.045em}
+.hero p{max-width:40rem;margin-top:.9rem}
+.hero .topic{margin:0 0 .55rem;color:var(--accent);font-weight:750}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin-top:1.15rem}
+.button{min-height:44px;display:inline-flex;align-items:center;padding:.5rem .9rem;background:var(--accent);color:#fff;border-radius:.5rem;font-weight:750;text-decoration:none}
+.button:hover{color:white;background:#39245a}
+.button.secondary{background:var(--paper);color:var(--accent);border:1px solid #c8b6d9}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,4vw,1.65rem)}
+.hero .paper{box-shadow:.38rem .38rem 0 #dfd1eb}
+.hero .paper p{margin-top:.5rem}
+.data{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;margin-top:.8rem}
+.data dd{margin:0;text-align:right;font-weight:750}
+.section{padding:clamp(1.65rem,5vw,3.3rem) 0;border-bottom:1px solid var(--line)}
+.section:last-child{border-bottom:0}
+h2{font-size:clamp(1.48rem,3vw,2.2rem);margin-bottom:.75rem}
+h3{font-size:1.18rem;margin-bottom:.4rem}
+.lead,.prose{max-width:48rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:.85rem;padding:1.15rem;display:flex;flex-direction:column;align-items:flex-start}
+.card p{margin-bottom:.5rem}
+.card a{display:inline-flex;min-height:44px;align-items:center;margin-top:auto;font-weight:750}
+.icon{width:42px;height:42px;object-fit:contain;border-radius:.55rem;vertical-align:middle;margin-right:.5rem}
+.note{color:var(--muted);font-size:.94rem}
+.prose>h3{margin-top:1.25rem}
+ol,ul{margin:.6rem 0 0;padding-left:1.45rem}
+li+li{margin-top:.45rem}
+details{border:1px solid var(--line);background:var(--paper);border-radius:.55rem;padding:0 1rem;margin-top:.55rem}
+summary{cursor:pointer;min-height:44px;padding:.5rem 0;font-weight:750}
+details p{padding-bottom:.8rem}
+.guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,20rem);gap:clamp(1.25rem,5vw,3rem);align-items:start}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.65rem;background:white}
+figure a{display:block}
+figcaption{font-size:.91rem;color:var(--muted);margin-top:.45rem}
+footer .container{padding:.8rem 0 1rem}
+footer p{color:var(--muted);font-size:.9rem}
+.breadcrumb{min-height:44px;display:flex;align-items:center}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--paper)}
+th,td{border:1px solid var(--line);padding:.58rem .7rem;text-align:left;vertical-align:top}
+thead{background:var(--tint)}
+@media(max-width:50rem){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:41rem){.hero-grid,.guide{grid-template-columns:1fr}figure{max-width:20rem}}
+@media(max-width:30rem){.grid{grid-template-columns:1fr}.head{padding-block:.6rem}.head nav{gap:0 .77rem}}
+
+/* 施術ログの比較はスマホでは縦並びにする。 */
+#compare .grid{align-items:start}
+#compare .card{gap:.3rem}
+@media(max-width:42.5rem){#compare .grid{grid-template-columns:minmax(0,1fr)}#compare .card h3{display:flex;align-items:center;gap:.25rem}#compare .card .icon{flex:none}}
